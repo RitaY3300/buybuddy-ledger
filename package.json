@@ -1,0 +1,17 @@
+{
+  "name": "buybuddy-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "買好記：照片代購記帳、台銀參考匯率、PDF/JPG 請款與收款追蹤",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "wrangler dev --ip 127.0.0.1",
+    "deploy": "wrangler deploy",
+    "test": "node tests/ledger.cjs && node tests/rates.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.138.0"
+  }
+}
